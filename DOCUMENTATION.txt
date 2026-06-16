@@ -1,0 +1,60 @@
+Name : Muhammed Favas M
+Date : 14/01/2026
+PROJECT : INVERTED SEARCH
+
+DESCRIPTION:
+
+This project implements an Inverted Search system using hash tables and linked lists.
+It indexes words from multiple text files and stores the file names and word counts, allowing fast word searching.
+
+VALIDATIONS:
+
+    Creates a hash table of size 28.
+
+    Validates command line arguments.
+
+    Accepts only .txt files.
+
+    Checks file existence and non-empty content.
+
+    Avoids duplicate file entries.
+
+FILE PROCESSING:
+
+    File names are stored in a linked list.
+
+    Each file is opened and read word by word.
+
+    Words are separated using space and newline.
+
+    Hash index is calculated using the first character of the word.
+
+OPERATIONS:
+
+CREATE DATABASE
+
+    Stores words in hash table.
+
+    Creates main node for each word.
+
+    Creates sub nodes for file name and word count.
+
+DISPLAY DATABASE
+
+    Displays index, word, file count, and word count.
+
+SEARCH DATABASE
+
+    Searches for a given word and prints details.
+
+SAVE DATABASE
+
+    Saves database contents to a text file.
+
+UPDATE DATABASE
+
+    Loads database from a saved file format.
+
+EXIT
+
+    Frees all allocated memory.
